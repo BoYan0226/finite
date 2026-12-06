@@ -1,0 +1,13 @@
+{
+  "name": "finite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Before we give the keys back — a story in ten disappearing fragments.",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node tests/verify.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "key": "sea",
+    "prompt": "Use case: photorealistic-natural. Asset type: photograph for an experimental art website about finite memories. One cinematic analog 35mm photograph, wide landscape 3:2 composition. A solitary tiny unoccupied rowboat on still pale jade-green ocean, hazy horizon, distant dark headland on left, very overcast muted sky. Deep blue green sea with glimmer of silver, slightly faded highlights, fine visible film grain, imperfect focus, nostalgic stillness, 1990s intimate art photography, beautiful restrained composition. No text, no borders, no montage, no watermark."
+  },
+  {
+    "key": "curtain",
+    "prompt": "Use case: photorealistic-natural. Asset type: intimate analog art photograph, portrait composition. Close view of a sheer off-white curtain blowing gently into a dark old room through a tall wooden window; warm late afternoon light falls across the fabric and sill. Moody almost black olive shadows, faded pale amber highlights, fine 35mm film grain, poetic and slightly blurred like an old personal Polaroid, elegant cinematic composition. No people, no text, no border, no watermark."
+  },
+  {
+    "key": "flower",
+    "prompt": "Use case: photorealistic-natural. Asset type: still life photo for an experimental art website about finite memories. A single dried red poppy with long thin curved stem lying diagonally on deep dark burgundy matte paper. Macro flat-lay fine art photography, sculptural papery petals, very restrained color palette of burnt vermilion flower and burgundy background, soft subtle side lighting, delicate shadow, analog grain, intimate tactile detail. Square image, no text, no frame, no other objects, no watermark."
+  }
+]
