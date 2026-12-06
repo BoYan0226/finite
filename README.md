@@ -14,6 +14,6 @@ Before we give the keys back：一个人和母亲在旧家交还钥匙前，度�
 
 验证涵盖滚动和触摸每段仅触发一次、长惯性尾段、惯性中的新推动、六次快速停顿再触发、同帧同步、输入合并、停手后无补播、固定叠层、唯一清晰目标、30/60/120Hz 运动一致性、减少动态效果、键盘与点击、刷新和空闲停止动画。
 
-`index.html` 编辑文字与元素；`style.css` 编辑构图、配色和动画；`app.js` 编辑消失顺序与节奏。替换 assets 中同名图片即可换成自己的作品。当前三张照片为 imagegen 生成的示意创作，折纸为 CSS 图形，生成提示词见 `assets/prompts.json`。
+`index.html` 编辑文字与元素；`style.css` 编辑构图、配色和动画；`app.js` 编辑消失顺序与节奏。替换 assets 中同名图片即可换成自己的作品。海边和干花照片为 imagegen 生成的示意创作，折纸为 CSS 图形，生成提示词见 `assets/prompts.json`（其中 curtain 是已替换的旧示意图）。第三个元素现使用 christian tokoto 拍摄的无窗帘窗户照片：[Unsplash 原图](https://unsplash.com/photos/an-empty-room-with-a-window-and-a-balcony-sNGGWfvr5ys)，按 [Unsplash License](https://unsplash.com/license) 使用，文件为 `assets/bare-window.jpg`。
 
 不联网，不采集访客信息。支持键盘与屏幕阅读器提示。
